@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>轉格！</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main>
+<header><p class="eyebrow">W10 REDIS 個人小專題</p><h1>轉格<span>！</span></h1>
+<p>記住亮格。棋盤向右轉 90° 後，點出亮格的新位置。</p></header>
+<section class="play" aria-label="遊戲">
+<div class="stats"><strong id="round">練習</strong><span id="queue">無限闖關</span></div>
+<div class="stats hud"><strong id="lives" aria-live="polite">生命 2／2</strong><strong id="points" aria-live="polite">得分 0</strong></div>
+<div class="board-space"><div id="board" class="board" aria-label="四乘四棋盤"></div></div>
+<p id="message" role="status">示例：左上角的亮格，向右轉後會到右上角。</p>
+<div class="actions"><button id="primary">開始遊戲</button><button id="restart" class="secondary" hidden>重新開始</button><button id="end-run" class="secondary" hidden>結束本局</button></div>
+</section>
+<section id="history" hidden><div class="stats"><h2>本局結果</h2><strong id="score"></strong></div>
+<div id="rows"></div><button id="download" class="secondary">下載 Redis 紀錄</button></section>
+</main><script src="/static/game.js?v=endless1"></script></body></html>
